@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>Wisielec – Turniej Miraculów</title>
+		<link href="motywy.css" rel="stylesheet">
+		<link href="style.css" rel="stylesheet">
+		<script src="script6.js" defer></script>
+	</head>
+	<body id="gra-2-theme">
+		<div id="container">
+			<header>
+				<h1>Gra w wisielca – Turniej Miraculów</h1>
+			</header>
+			<section>
+				<h2>Wisielec</h2>
+				<article>
+					<div id="main">
+						<div id="main-game-field">
+						</div>
+				
+						<div id="letters-field"></div>
+						<p id="guess-para">Zgadnij hasło: <input type="text" name="guess" id="guess"></input> <span class="button" id="guess-button">Wyślij</span></p>
+						<p id="start-para">Podaj hasło (rozpoczyna grę): <input type="password" name="word" id="word"></input> <span class="button" id="start-button">Rozpocznij</span></p>
+					</div>
+					<div id="hangman-field">
+						<img id="hangman" src="images/wisielec-0.png" width="100%" alt="wisielec">
+						
+						<div id="hangman-letters"></div>
+					</div>
+				</article>
+			</section>
+			<aside>
+				<h2>Uczestnicy</h2>
+				
+				<p id="turn">Obecna tura: 0</p>
+				
+				<p id="time">Czas: 00:00:00</p>
+				<ul id="member-list">
+				</ul>
+				
+				<p>Wybierz typ uczestnika:</p>
+				<select name="member-type" id="member-type">
+					<option value="setter">Zadający</option>
+					<option value="guesser">Zgadujący</option>
+					<option value="left">Opuścił grę</option>
+				</select>
+				
+				<p>Dodaj uczestnika: <input type="text" name="add-member" id="add-member"></input></p>
+				<p><span class="button" id="add-member-button">Dodaj</span></p>
+			</aside>
+			<footer>
+				<p>&copy; Akodone 2022</p>
+				<!--<div id="themes"><img src="images/biedronka.png" alt="Ikonka Biedronki" data-theme="biedronka" /><img src="images/czarny-kot.png" alt="Ikonka Czarnego Kota"  data-theme="czarny-kot" /></div> -->
+			</footer>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,117 @@
+/* Domyślny */
+#default-theme {
+	--header-footer-background:#999;
+	--section-background:#eee;
+	--aside-background:#aaa;
+	--button-border-color:#000;
+	--button-background:#999;
+	--header-footer-text:#000;
+	--section-text:#000;
+	--aside-text:#000;
+	--button-text:#000;
+	--setter-border:red;
+	--invert-hangman:0;
+}
+
+/* Biedronka i Czarny Kot */
+#biedronka-theme {
+	--header-footer-background:darkred;
+	--section-background:#fdd;
+	--aside-background:#f9a;
+	--button-border-color:#000;
+	--button-background:darkred;
+	--header-footer-text:#fff;
+	--section-text:#000;
+	--aside-text:#000;
+	--button-text:#fff;
+	--setter-border:lime;
+	--invert-hangman:0;
+}
+
+#czarny-kot-theme {
+	--header-footer-background:lime;
+	--header-footer-text:#000;
+	--section-background:#111;
+	--section-text:#fefefe;
+	--aside-background:#333;
+	--aside-text:#fefefe;
+	--button-border-color:green;
+	--button-background:lime;
+	--button-text:#000;
+	--setter-border:red;
+	--invert-hangman:1;
+}
+
+/* 2023 */
+#ryuko-theme {
+	--header-footer-background:#84000D;
+	--section-background:#FFFFCD;
+	--aside-background:#C2403C;
+	--button-background:#84000D;
+	--header-footer-text:#FFFF1C;
+	--section-text:#111;
+	--aside-text:#FFFF1C;
+	--button-text:#FFFF1C;
+	--setter-border:red;
+}
+
+#argos-theme {
+	--header-footer-background:#2807BF;
+	--section-background:#F3C9EA;
+	--aside-background:#5B14FF;
+	--button-background:#2807BF;
+	--header-footer-text:#F5BDE7;
+	--section-text:#08005A;
+	--aside-text:#F5BDE7;
+	--button-text:#F5BDE7;
+	--setter-border:red;
+}
+
+/* 2025 */
+#gra-1-theme {
+	--header-footer-background:#090E49;
+	--section-background:#A6B2D1;
+	--aside-background:#283873;
+	--button-background:#090E49;
+	--header-footer-text:#FFF27A;
+	--section-text:#090E49;
+	--aside-text:#FFF27A;
+	--button-text:#FFF27A;
+	--setter-border:red;
+}
+
+#gra-2-theme {
+	--header-footer-background:#D17C00;
+	--section-background:#FFF;
+	--aside-background:#444;
+	--button-background:#D17C00;
+	--header-footer-text:#000;
+	--section-text:#000;
+	--aside-text:#FFF;
+	--button-text:#000;
+	--setter-border:red;
+}
+
+#gra-2-theme {
+	--header-footer-background:#D17C00;
+	--section-background:#FFF;
+	--aside-background:#222;
+	--button-background:#D17C00;
+	--header-footer-text:#000;
+	--section-text:#000;
+	--aside-text:#FFF;
+	--button-text:#000;
+	--setter-border:red;
+}
+
+#gra-3-theme {
+	--header-footer-background:#D03E9A;
+	--section-background:#FFD6F0;
+	--aside-background:#300D23;
+	--button-background:#D03E9A;
+	--header-footer-text:#300D23;
+	--section-text:#300D23;
+	--aside-text:#FFD6F0;
+	--button-text:#000;
+	--setter-border:red;
+}

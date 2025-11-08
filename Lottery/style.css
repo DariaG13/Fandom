@@ -1,0 +1,103 @@
+/* kontenery */
+#main {
+    display:flex;
+    justify-content:space-around;
+}
+
+#container {
+    width:90vh;
+    position:relative;
+}
+
+/* strzałka */
+#arrow {
+    width:calc(8vh - 5px);
+    height:calc(8vh - 5px);
+    border-right:5px solid darkred;
+    border-bottom:5px solid darkred;
+    z-index:3;
+    position:absolute;
+    left:calc(45vh - 4vh + 2.5px);
+    top:-1vh;
+    transform:rotate(45deg)
+}
+
+/* koło */
+#wheel {
+    height:90vh;
+    width:90vh;
+    border:5px solid black;
+    border-radius:50%;
+    position:relative;
+    overflow:hidden;
+    z-index:2;
+    top:5vh;
+}
+
+.slice {
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 50%;
+    transform-origin: 0% 100%;
+}
+
+.slice p {
+    position: absolute;
+    left: -100%;
+    width: 200%;
+    height: 200%;
+    text-align: center;
+    font-size:1.3rem;
+}
+
+.slice:nth-of-type(4n + 1) {
+    background-color:#f77
+}
+
+.slice:nth-of-type(4n + 2) {
+    background-color:#ff7
+}
+
+.slice:nth-of-type(4n + 3) {
+    background-color:#7f7
+}
+
+.slice:nth-of-type(4n + 4) {
+    background-color:#77f
+}
+
+/* klasa zwycięzcy */
+.winner {
+    filter:brightness(2);
+    z-index:500;
+    box-shadow:0 0 20px gold;
+}
+
+/* lista */
+.without-dots {
+    padding:0;
+}
+
+.without-dots li {
+    list-style:none;
+}
+
+/* guzik do losowania */
+#guzik {
+    display:inline-block;
+    border:5px solid black;
+    background-color:red;
+    color:black;
+    font-size:1.5em;
+    padding:0.5em;
+    font-weight:bold;
+}
+
+#guzik:hover {
+    cursor:pointer;
+    filter:brightness(0.7);
+    box-shadow:2px 2px 10px rgb(7, 35, 7);
+}
